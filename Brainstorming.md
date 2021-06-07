@@ -22,5 +22,20 @@ Abbonato: utente non solo registrato ma anche pagamente il servizio, ha le stess
 
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1nT33xRQweB162Ilxq3Zt4q_0o57-XM8jJG8rS4yGwcM/edit)
 
-
 ## Mockup 
+
+![](https://github.com/LeonardoMalcotti/TheCameron/blob/0e81e4d67d3b7b978304dc9511e33a7eab91a83e/image/form_registrazione.png)
+
+![](https://github.com/LeonardoMalcotti/TheCameron/blob/0e81e4d67d3b7b978304dc9511e33a7eab91a83e/image/login.png)
+
+![](https://github.com/LeonardoMalcotti/TheCameron/blob/0e81e4d67d3b7b978304dc9511e33a7eab91a83e/image/Profilo_abbonamento_logout.png)
+
+![](https://github.com/LeonardoMalcotti/TheCameron/blob/0e81e4d67d3b7b978304dc9511e33a7eab91a83e/image/Pagina_autore.png)
+
+![](https://github.com/LeonardoMalcotti/TheCameron/blob/0e81e4d67d3b7b978304dc9511e33a7eab91a83e/image/homePage.png)
+
+![](https://github.com/LeonardoMalcotti/TheCameron/blob/0e81e4d67d3b7b978304dc9511e33a7eab91a83e/image/Nuovo_Articolo.png)
+
+![](https://github.com/LeonardoMalcotti/TheCameron/blob/0e81e4d67d3b7b978304dc9511e33a7eab91a83e/image/Pagina_articolo.png)
+
+
