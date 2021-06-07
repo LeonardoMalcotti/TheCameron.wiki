@@ -20,7 +20,7 @@ Il progetto ha avuto un andamento regolare per quando riguardo lo sviluppo, ha s
 
 ### Architettura
 
-[Image](image/Blank diagram.png)
+[Image](https://github.com/LeonardoMalcotti/TheCameron/blob/0e81e4d67d3b7b978304dc9511e33a7eab91a83e/image/Blank%20diagram.png)
 
 ### Organizzazione repository
 
