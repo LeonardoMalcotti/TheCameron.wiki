@@ -1,5 +1,3 @@
-# The Cameron 
-
 The Cameron è una web app di condivisione e pubblicazione articoli. L'utente ha la possibilità di accedere come guest, registrato o abbonato, in base al grado posseduto può accedere a funzionalità ed articoli diversi, è possibile definire delle preferenze di lettura (scientifico, informatico, fantascienza....) e salvare o seguire i testi e gli autori preferiti.
 
 ### Brainstorming
