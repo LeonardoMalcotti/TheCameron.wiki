@@ -20,7 +20,7 @@ Il progetto ha avuto un andamento regolare per quando riguardo lo sviluppo, ha s
 
 ### Architettura
 
--> Image
+[Image](image/Blank diagram.png)
 
 ### Organizzazione repository
 
