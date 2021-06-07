@@ -4,7 +4,7 @@ The Cameron è una web app di condivisione e pubblicazione articoli. L'utente ha
 
 ### Brainstorming
 
-* Document
+* [Document](https://github.com/LeonardoMalcotti/TheCameron/wiki/Brainstorming)
 
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1nT33xRQweB162Ilxq3Zt4q_0o57-XM8jJG8rS4yGwcM/edit#gid=0)
 
