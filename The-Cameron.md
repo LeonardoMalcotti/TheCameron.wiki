@@ -57,7 +57,7 @@ Una feature, user story o item è concluso se:
 
 * [Sprint backlog e Burndown chart](https://docs.google.com/spreadsheets/d/1iq2Y3-EQVXpjwhRFGDwBuISH93vBWXl9fhQhq9eQkT4/edit#gid=0)
 
-* Test cases
+* [Test cases 1](https://docs.google.com/spreadsheets/d/18GbVDOhSuMv0U7PHTkqs1sLvwep1R6Rc/edit#gid=440424020)
 
 * Heroku
 * how to demo per demo “offline”
@@ -85,7 +85,7 @@ Una feature, user story o item è concluso se:
 
 * [Sprint backlog e Burndown chart](https://docs.google.com/spreadsheets/d/1oWE7JZeryTlE7SwRYtroFvpykME0LyC3REStamVWYvY/edit)
 
-* Test cases
+* [Test cases 2](https://docs.google.com/spreadsheets/d/11oGFdyBGam-vRw1_jLeWh1wH0qBhMb8B/edit#gid=1384429255)
 
 * Heroku
 * how to demo per demo “offline”
