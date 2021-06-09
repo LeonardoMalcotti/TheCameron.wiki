@@ -1,4 +1,4 @@
-The Cameron è una web app di condivisione e pubblicazione articoli. L'utente ha la possibilità di accedere come guest, registrato o abbonato, in base al grado posseduto può accedere a funzionalità ed articoli diversi, è possibile definire delle preferenze di lettura (scientifico, informatico, fantascienza....) e salvare o seguire i testi e gli autori preferiti.
+The Cameron è una web app di condivisione e pubblicazione articoli. L'utente ha la possibilità di accedere come guest, registrato o abbonato e, in base al grado posseduto, può accedere a funzionalità ed articoli differenti, è possibile definire delle preferenze di lettura (scientifico, informatico, fantascienza....) e salvare o seguire i testi e gli autori preferiti.
 
 ### Brainstorming
 
@@ -8,7 +8,7 @@ The Cameron è una web app di condivisione e pubblicazione articoli. L'utente ha
 
 ## Introduzione
 
-Il progetto ha avuto un andamento regolare per quando riguardo lo sviluppo, ha seguito in maniera coerente il product backlog e le user stories sono state concluse senza aggiunte o variazioni. Segnaliamo, tuttavia, i tempi previsti per lo sviluppo che non sono stati congrui con i tempi effettivi, i giorni di lavoro sono stati dilazionati nel tempo posticipando i tempi di consegna, mentre le unità di ore previste per le user stories sono state sovrastimate in molti casi, come si può vedere dagli sprint backlog le per lo sviluppo sono state inferiori.
+Il progetto ha avuto un andamento regolare per quando riguardo lo sviluppo, ha seguito in maniera coerente il product backlog e le user stories sono state concluse senza particolari aggiunte o variazioni. Segnaliamo, tuttavia, i tempi previsti per lo sviluppo che non sono stati congrui con i tempi effettivi, i giorni di lavoro sono stati dilazionati nel tempo posticipando la consegna, mentre le unità di ore previste per le user stories sono state in molti casi sovrastimate.
 
 ### Link 
 
@@ -22,9 +22,9 @@ Il progetto ha avuto un andamento regolare per quando riguardo lo sviluppo, ha s
 
 ### Organizzazione repository
 
-La repository è stata suddivisa tra front-end e back-end che a sua volta contengono le cartelle delle specifiche dei lavori
-Back-end -> Models / HTTPCalls -> Test
-Front-end -> Pages / Scripts / Styles
+La repository è stata suddivisa tra front-end e back-end che a sua volta contengono le cartelle delle specifiche dei lavori:
+> Back-end -> Models / HTTPCalls -> Test
+> Front-end -> Pages / Scripts / Styles
 
 ### Strategia di Branch
 
@@ -41,15 +41,15 @@ Una feature, user story o item è concluso se:
 
 ## Sprint 1
 
-(Migliora Goal) Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stories. La web app al termine dello sprint deve presentare lo scheletro, ovvero la creazione e lettura articoli 
+Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stories. La web app al termine dello sprint deve presenta lo scheletro del sito, ovvero la possibilità di registrarsi, loggarsi e abbonarsi, scrivere e leggere articoli e avere un homepage e poter effettuare ricerche tra autori e articoli. In questo sprint essendo maggiormente complesso rispetto al secondo è stato preferito creare un'interfaccia base senza particolarità grafiche.
 
 ### Dinamiche di gruppo
 
-(problemi emersi durante il daily scrum e come li avete risolti, team working, organizzazione del team organization)
+()Il team ha lavorato bene, con una partecipazione generale da parte di tutti i membri e una continua esposizione dei dubbi sorti durante il lavoro.
 
 ### Prescrizioni scrum
 
-()
+()Leonardo Malcotti, per via delle sue maggiori conoscenze ha rivestito il ruolo di Scrum Master monitorando i progressi. Nei daily scrum e stato definito l'API e la documentazione
 
 ### Product backlog refinement (backlog grooming)
 
@@ -69,7 +69,7 @@ Una feature, user story o item è concluso se:
  
 ## Sprint 2
 
-(Goal)
+Nel secondo sprint sono state terminate le ultime 5 user stories riguardanti la gestione delle preferenze, la restrizioni articoli a utenti non abbonati, la possibilità di seguire gli autori e la lettura sulla base delle preferenze dell'utente. Inoltre la fine dello sprint è stata incentrata sulla sistemazione dello sviluppo UI e l'inserimento di interfacce grafiche.
 
 ### Dinamiche di gruppo
 
