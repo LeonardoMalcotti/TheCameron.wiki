@@ -24,6 +24,7 @@ Il progetto ha avuto un andamento regolare per quando riguardo lo sviluppo, ha s
 
 La repository è stata suddivisa tra front-end e back-end che a sua volta contengono le cartelle delle specifiche dei lavori:
 > Back-end -> Models / HTTPCalls -> Test
+
 > Front-end -> Pages / Scripts / Styles
 
 ### Strategia di Branch
