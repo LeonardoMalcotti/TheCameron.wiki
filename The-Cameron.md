@@ -56,7 +56,9 @@ Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stor
 
 (?)
 
-* [Sprint backlog e Burndown chart](https://docs.google.com/spreadsheets/d/1iq2Y3-EQVXpjwhRFGDwBuISH93vBWXl9fhQhq9eQkT4/edit#gid=0)
+![](https://github.com/LeonardoMalcotti/TheCameron/blob/cea67b0709cd69c4345726c10bd9e7f84b94ff1d/image/chart1.png)
+
+* [Sprint backlog](https://docs.google.com/spreadsheets/d/1iq2Y3-EQVXpjwhRFGDwBuISH93vBWXl9fhQhq9eQkT4/edit#gid=0)
 
 * [Test cases 1](https://docs.google.com/spreadsheets/d/18GbVDOhSuMv0U7PHTkqs1sLvwep1R6Rc/edit#gid=440424020)
 
@@ -84,7 +86,9 @@ Nel secondo sprint sono state terminate le ultime 5 user stories riguardanti la 
 
 (?)
 
-* [Sprint backlog e Burndown chart](https://docs.google.com/spreadsheets/d/1oWE7JZeryTlE7SwRYtroFvpykME0LyC3REStamVWYvY/edit)
+![](https://github.com/LeonardoMalcotti/TheCameron/blob/cea67b0709cd69c4345726c10bd9e7f84b94ff1d/image/chart2.png)
+
+* [Sprint backlog](https://docs.google.com/spreadsheets/d/1oWE7JZeryTlE7SwRYtroFvpykME0LyC3REStamVWYvY/edit)
 
 * [Test cases 2](https://docs.google.com/spreadsheets/d/11oGFdyBGam-vRw1_jLeWh1wH0qBhMb8B/edit#gid=1384429255)
 
