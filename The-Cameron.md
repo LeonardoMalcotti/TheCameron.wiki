@@ -51,9 +51,6 @@ Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stor
 ### Prescrizioni scrum
 
 (*)Leonardo Malcotti, per via delle sue maggiori conoscenze ha rivestito il ruolo di Scrum Master monitorando i progressi. Nei daily scrum sono state definite l'API, la documentazione e la suddivisione delle user stories in base alla mole di lavoro, il team ha lavorato a coppie per potersi coordinare meglio nella fase di testing.
-
-//### Product backlog refinement (backlog grooming)
-(*) togli titolo metti sopra
 Come accennato in precedenza il product backlog non ha avuto particolari variazioni
 
 ![](https://github.com/LeonardoMalcotti/TheCameron/blob/cea67b0709cd69c4345726c10bd9e7f84b94ff1d/image/chart1.png)
@@ -90,13 +87,9 @@ Nel secondo sprint sono state terminate le ultime 5 user stories riguardanti la 
 
 ()
 
-### Product backlog refinement (backlog grooming)
+![](https://github.com/LeonardoMalcotti/TheCameron/blob/65c6154a85f1ad8818a3646f2b38450b06404632/image/chart2.png)
 
-(?)
-
-![](https://github.com/LeonardoMalcotti/TheCameron/blob/ac4af9aeb746073c8f11f41e7b544df573a1ffd2/image/chart2.png)
-
-
+Dal burndown chart, come nel primo sprint, si può notare che le ore stimate di lavoro sono state superiori alle ore effettive di lavoro, in particolare sono state stimate 72 ore e il lavoro ha richiesto 68,5 ore. Il lavoro e le ore sono state dilazionate nel tempo come il primo sprint ma siamo comunque riusciti a concludere il lavoro in 14 giorni lavorativi.
 
 * [Sprint backlog](https://docs.google.com/spreadsheets/d/1oWE7JZeryTlE7SwRYtroFvpykME0LyC3REStamVWYvY/edit)
 
