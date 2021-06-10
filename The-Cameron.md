@@ -76,9 +76,6 @@ Linea Rosso definisce l'andamento effettivo del lavoro
 
 * [Test cases 1](https://docs.google.com/spreadsheets/d/18GbVDOhSuMv0U7PHTkqs1sLvwep1R6Rc/edit#gid=440424020)
 
-* [Heroku](https://thecameron.herokuapp.com)
-* how to demo per demo “offline”
-
 ### Commento
 
 (*)Durante questo primo sprint il team ha lavorato in maniera coesa, ci è piaciuto molto il clima di aiuto e collaborazione creato, la suddivisione del lavoro è stata equa e il lavoro tra coppie, per lo sviluppo e il testing, è stato molto produttivo. Il tempo di lavoro tuttavia è stato dilazionato, molti giorni non sono stati produttivi e i 17 giorni previsti per il primo sprint sono stati suddivisi in poco più di un mese.
@@ -103,9 +100,12 @@ Linea Rosso definisce l'andamento effettivo del lavoro
 
 * [Test cases 2](https://docs.google.com/spreadsheets/d/11oGFdyBGam-vRw1_jLeWh1wH0qBhMb8B/edit#gid=1384429255)
 
-* [Heroku](https://thecameron.herokuapp.com)
-* how to demo per demo “offline”
-
 ### Commento
 
 (commenti generali finali sullo Sprint #2: cosa ha funzionato bene e cosa no, altri commenti finali)
+
+
+## Finale 
+
+* [Heroku](https://thecameron.herokuapp.com)
+* how to demo per demo “offline”
