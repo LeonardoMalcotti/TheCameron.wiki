@@ -42,21 +42,26 @@ Una feature, user story o item è concluso se:
 
 ## Sprint 1
 
-Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stories. La web app al termine dello sprint deve presenta lo scheletro del sito, ovvero la possibilità di registrarsi, loggarsi e abbonarsi, scrivere e leggere articoli e avere un homepage e poter effettuare ricerche tra autori e articoli. In questo sprint essendo maggiormente complesso rispetto al secondo è stato preferito creare un'interfaccia base senza particolarità grafiche.
+Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stories. La web app al termine dello sprint presenta lo scheletro del sito ovvero la possibilità di registrarsi, loggarsi e abbonarsi, scrivere e leggere articoli e avere un homepage e poter effettuare ricerche tra autori e articoli. Essendo maggiormente complesso rispetto al secondo è stato preferito creare un'interfaccia base senza particolarità grafiche.
 
 ### Dinamiche di gruppo
 
-()Il team ha lavorato bene, con una partecipazione generale da parte di tutti i membri e una continua esposizione dei dubbi sorti durante il lavoro.
+(*)Il team ha lavorato bene, con una partecipazione generale da parte di tutti i membri e una continua esposizione dei dubbi sorti durante il lavoro. All'inizio le conoscenze non erano omogenee tra i vari membri ma nello sviluppo si sono allineate. 
 
 ### Prescrizioni scrum
 
-()Leonardo Malcotti, per via delle sue maggiori conoscenze ha rivestito il ruolo di Scrum Master monitorando i progressi. Nei daily scrum e stato definito l'API e la documentazione
+(*)Leonardo Malcotti, per via delle sue maggiori conoscenze ha rivestito il ruolo di Scrum Master monitorando i progressi. Nei daily scrum sono state definite l'API, la documentazione e la suddivisione delle user stories in base alla mole di lavoro, il team ha lavorato a coppie per potersi coordinare meglio nella fase di testing.
 
-### Product backlog refinement (backlog grooming)
-
-(?)
+//### Product backlog refinement (backlog grooming)
+(*) togli titolo metti sopra
+Come accennato in precedenza il product backlog non ha avuto particolari variazioni
 
 ![](https://github.com/LeonardoMalcotti/TheCameron/blob/cea67b0709cd69c4345726c10bd9e7f84b94ff1d/image/chart1.png)
+
+Come possiamo notare dal burndown chart lo sviluppo ha avuto un andamento piuttosto regolare, le ore di lavoro previste erano 84 mentre le ore effettive di lavoro sono state 74,5.
+Linea Blu definisce l'andamento previsto a 84 ore lavorative.
+Linea Verde definisce l'andamento ipotetico delle ore effettive, 74,5
+Linea Rosso definisce l'andamento effettivo del lavoro
 
 * [Sprint backlog](https://docs.google.com/spreadsheets/d/1iq2Y3-EQVXpjwhRFGDwBuISH93vBWXl9fhQhq9eQkT4/edit#gid=0)
 
@@ -67,15 +72,18 @@ Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stor
 
 ### Commento
 
+(*)Durante questo primo sprint il team ha lavorato in maniera coesa, ci è piaciuto molto il clima di aiuto e collaborazione creato, la suddivisione del lavoro è stata equa e il lavoro tra coppie, per lo sviluppo e il testing, è stato molto produttivo. Il tempo di lavoro tuttavia è stato dilazionato, molti giorni non sono stati produttivi e i 17 giorni previsti per il primo sprint sono stati suddivisi in poco più di un mese.
+
 (commenti generali finali sullo Sprint #1: cosa ha funzionato bene e cosa no, altri commenti finali)
 
  
 ## Sprint 2
 
-Nel secondo sprint sono state terminate le ultime 5 user stories riguardanti la gestione delle preferenze, la restrizioni articoli a utenti non abbonati, la possibilità di seguire gli autori e la lettura sulla base delle preferenze dell'utente. Inoltre la fine dello sprint è stata incentrata sulla sistemazione dello sviluppo UI e l'inserimento di interfacce grafiche.
+Nel secondo sprint sono state terminate le ultime 5 user stories riguardanti la gestione delle preferenze, la restrizioni degli articoli a utenti non abbonati, la possibilità di seguire gli autori e la lettura sulla base delle preferenze dell'utente. Inoltre la fine dello sprint è stata incentrata sulla sistemazione dello sviluppo UI, quindi l'inserimento di interfacce grafiche, e le correzioni generali causate dai merge.
 
 ### Dinamiche di gruppo
 
+(*)Come durante il primo sprint ci siamo divisi in coppie per lo sviluppo, 
 (problemi emersi durante il daily scrum e come li avete risolti, team working, organizzazione del team organization)
 
 ### Prescrizioni scrum
