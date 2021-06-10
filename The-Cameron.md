@@ -94,7 +94,7 @@ Nel secondo sprint sono state terminate le ultime 5 user stories riguardanti la 
 
 (?)
 
-![](https://github.com/LeonardoMalcotti/TheCameron/blob/cea67b0709cd69c4345726c10bd9e7f84b94ff1d/image/chart2.png)
+![](https://github.com/LeonardoMalcotti/TheCameron/blob/ac4af9aeb746073c8f11f41e7b544df573a1ffd2/image/chart2.png)
 
 
 
