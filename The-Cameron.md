@@ -51,7 +51,7 @@ Una feature, user story o item è concluso se:
 
 ### Dinamiche di gruppo
 
-(*)Il team ha lavorato bene, con una partecipazione generale da parte di tutti i membri e una continua esposizione dei dubbi sorti durante il lavoro. All'inizio le conoscenze non erano omogenee tra i vari membri ma nello sviluppo si sono allineate. 
+(*)Il team ha lavorato bene, con una partecipazione generale da parte di tutti i membri e una continua esposizione dei dubbi sorti durante il lavoro. All'inizio le conoscenze non erano omogenee tra i vari membri ma nello sviluppo si sono sufficientemente allineate.
 
 ### Prescrizioni scrum
 
@@ -111,7 +111,20 @@ Linea Rosso definisce l'andamento effettivo del lavoro
 (commenti generali finali sullo Sprint #2: cosa ha funzionato bene e cosa no, altri commenti finali)
 
 
-## Finale 
+## Heroku - How to demo offline 
 
 * [Heroku](https://thecameron.herokuapp.com)
-* how to demo per demo “offline”
+
+Per l'utilizzo in locale della web app è necessario:
+
+- node.js
+
+- Heroku CLI
+
+In seguito, per avviare in locale la web app, è necessario clonare in locale la repository e navigare nella cartella del progetto, successivamente eseguire i seguenti comandi:
+
+- `npm install`
+
+- `heroku local web`
+
+Avviato il server, per accedere alla pagina andare all'url `http://localhost:3000/`
