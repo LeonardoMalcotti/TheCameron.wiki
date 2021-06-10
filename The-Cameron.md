@@ -1,5 +1,16 @@
 The Cameron è una web app di condivisione e pubblicazione articoli. L'utente ha la possibilità di accedere come guest, registrato o abbonato e, in base al grado posseduto, può accedere a funzionalità ed articoli differenti, è possibile definire delle preferenze di lettura (scientifico, informatico, fantascienza....) e salvare o seguire i testi e gli autori preferiti.
 
+### Componenti gruppo
+
+- Leonardo Javier Malcotti
+-> leonardo.malcotti@studenti.unitn.it
+- Francesca Elipanni
+-> francesca.elipanni@studenti.unitn.it
+- Andrea Lovo
+-> andrea.lovo@studenti.unitn.it
+- Filippo Fanton 
+-> filippo.fanton@studenti.unitn.it
+
 ### Brainstorming
 
 * [Document](https://github.com/LeonardoMalcotti/TheCameron/wiki/Brainstorming)
@@ -14,7 +25,7 @@ Il progetto ha avuto un andamento regolare per quando riguardo lo sviluppo, ha s
 
 * [Apiary](https://app.apiary.io/thecameron/editor)
 
-* Heroku
+* [Heroku](https://thecameron.herokuapp.com)
 
 ### Architettura
 
@@ -62,9 +73,11 @@ Linea Rosso definisce l'andamento effettivo del lavoro
 
 * [Sprint backlog](https://docs.google.com/spreadsheets/d/1iq2Y3-EQVXpjwhRFGDwBuISH93vBWXl9fhQhq9eQkT4/edit#gid=0)
 
+* [Set up project](https://github.com/LeonardoMalcotti/TheCameron/projects/1)
+
 * [Test cases 1](https://docs.google.com/spreadsheets/d/18GbVDOhSuMv0U7PHTkqs1sLvwep1R6Rc/edit#gid=440424020)
 
-* Heroku
+* [Heroku](https://thecameron.herokuapp.com)
 * how to demo per demo “offline”
 
 ### Commento
@@ -93,9 +106,11 @@ Dal burndown chart, come nel primo sprint, si può notare che le ore stimate di 
 
 * [Sprint backlog](https://docs.google.com/spreadsheets/d/1oWE7JZeryTlE7SwRYtroFvpykME0LyC3REStamVWYvY/edit)
 
+* [Set up project](https://github.com/LeonardoMalcotti/TheCameron/projects/2)
+
 * [Test cases 2](https://docs.google.com/spreadsheets/d/11oGFdyBGam-vRw1_jLeWh1wH0qBhMb8B/edit#gid=1384429255)
 
-* Heroku
+* [Heroku](https://thecameron.herokuapp.com)
 * how to demo per demo “offline”
 
 ### Commento
