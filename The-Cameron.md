@@ -2,18 +2,10 @@ The Cameron è una web app di condivisione e pubblicazione articoli. L'utente ha
 
 ### Componenti gruppo
 
-- Leonardo Javier Malcotti
-
-> leonardo.malcotti@studenti.unitn.it
-- Francesca Elipanni
-
-> francesca.elipanni@studenti.unitn.it
-- Andrea Lovo
-
-> andrea.lovo@studenti.unitn.it
-- Filippo Fanton 
-
-> filippo.fanton@studenti.unitn.it
+- Leonardo Javier Malcotti, leonardo.malcotti@studenti.unitn.it
+- Francesca Elipanni, francesca.elipanni@studenti.unitn.it
+- Andrea Lovo, andrea.lovo@studenti.unitn.it
+- Filippo Fanton, filippo.fanton@studenti.unitn.it
 
 ### Brainstorming
 
@@ -44,7 +36,7 @@ La repository è stata suddivisa tra front-end e back-end che a sua volta conten
 
 ### Strategia di Branch
 
-Per mantenere ordine all'interno della repo come strategia abbiamo preferito usare Git Feature Branch Workflow, poichè abbiamo potuto sviluppare parallelamente più user stories, mentre il branch main è sempre rimasto stabile.
+Per mantenere ordine all'interno della repository come strategia abbiamo preferito usare Git Feature Branch Workflow, poichè abbiamo potuto sviluppare parallelamente più user stories, mentre il branch main è sempre rimasto stabile.
 
 ### Definition of Done
 
@@ -55,9 +47,7 @@ Una feature, user story o item è concluso se:
 * i commenti sono completi e ben esplicativi
 
 
-## Sprint 1
-
-Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stories. La web app al termine dello sprint presenta lo scheletro del sito ovvero la possibilità di registrarsi, loggarsi e abbonarsi, scrivere e leggere articoli e avere un homepage e poter effettuare ricerche tra autori e articoli. Essendo maggiormente complesso rispetto al secondo è stato preferito creare un'interfaccia base senza particolarità grafiche.
+## Sprint
 
 ### Dinamiche di gruppo
 
@@ -68,6 +58,10 @@ Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stor
 (*)Leonardo Malcotti, per via delle sue maggiori conoscenze ha rivestito il ruolo di Scrum Master monitorando i progressi. Nei daily scrum sono state definite l'API, la documentazione e la suddivisione delle user stories in base alla mole di lavoro, il team ha lavorato a coppie per potersi coordinare meglio nella fase di testing.
 Come accennato in precedenza il product backlog non ha avuto particolari variazioni.
 
+
+## Sprint 1
+
+Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stories. La web app al termine dello sprint presenta lo scheletro del sito ovvero la possibilità di registrarsi, loggarsi e abbonarsi, scrivere e leggere articoli e avere un homepage e poter effettuare ricerche tra autori e articoli. Essendo maggiormente complesso rispetto al secondo è stato preferito creare un'interfaccia base senza particolarità grafiche.
 
 ![](https://github.com/LeonardoMalcotti/TheCameron/blob/cea67b0709cd69c4345726c10bd9e7f84b94ff1d/image/chart1.png)
 
@@ -91,19 +85,10 @@ Linea Rosso definisce l'andamento effettivo del lavoro
 
 (commenti generali finali sullo Sprint #1: cosa ha funzionato bene e cosa no, altri commenti finali)
 
- 
+
 ## Sprint 2
 
 Nel secondo sprint sono state terminate le ultime 5 user stories riguardanti la gestione delle preferenze, la restrizioni degli articoli a utenti non abbonati, la possibilità di seguire gli autori e la lettura sulla base delle preferenze dell'utente. Inoltre la fine dello sprint è stata incentrata sulla sistemazione dello sviluppo UI, quindi l'inserimento di interfacce grafiche, e le correzioni generali causate dai merge.
-
-### Dinamiche di gruppo
-
-(*)Come durante il primo sprint ci siamo divisi in coppie per lo sviluppo, 
-(problemi emersi durante il daily scrum e come li avete risolti, team working, organizzazione del team organization)
-
-### Prescrizioni scrum
-
-()
 
 ![](https://github.com/LeonardoMalcotti/TheCameron/blob/65c6154a85f1ad8818a3646f2b38450b06404632/image/chart2.png)
 
