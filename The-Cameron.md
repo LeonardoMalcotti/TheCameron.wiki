@@ -49,14 +49,17 @@ Una feature, user story o item è concluso se:
 
 ## Sprint
 
+### Introduzione, Prescrizioni scrum e backlog gromming
+
+Leonardo Malcotti, per via delle sue maggiori conoscenze ha rivestito il ruolo di Scrum Master monitorando i progressi e dividendo e organizzando il lavoro. Nei daily scrum sono state definite l'API, la documentazione e la suddivisione delle user stories in base alla mole di lavoro che presentavano, il team ha lavorato a coppie per potersi coordinare meglio nella fase di testing.
+Come accennato in precedenza il product backlog non ha avuto particolari variazioni, è rimasto coerente alla stesura iniziale. 
+Nel secondo sprint oltre alle user stories sono stati aggiungi due Item riguardanti correzioni front-end e back-end (causa merge), grafica, controllo API e test, organizzazione del codice con commenti e documentazione finale. A livello di svilluppo molte tecniche e strategie le abbiamo sviluppate durante il percorso, per esempio non presentiamo un Committing strategy.
+Per i test abbiamo scelto di sviluppare dei test atomici per ogni chiamata in particolare di testare i vari errori possibili.
+
 ### Dinamiche di gruppo
 
-(*)Il team ha lavorato bene, con una partecipazione generale da parte di tutti i membri e una continua esposizione dei dubbi sorti durante il lavoro. All'inizio le conoscenze non erano omogenee tra i vari membri ma nello sviluppo si sono sufficientemente allineate.
-
-### Prescrizioni scrum
-
-(*)Leonardo Malcotti, per via delle sue maggiori conoscenze ha rivestito il ruolo di Scrum Master monitorando i progressi. Nei daily scrum sono state definite l'API, la documentazione e la suddivisione delle user stories in base alla mole di lavoro, il team ha lavorato a coppie per potersi coordinare meglio nella fase di testing.
-Come accennato in precedenza il product backlog non ha avuto particolari variazioni.
+Il team ha lavorato bene, con una partecipazione generale da parte di tutti i membri e una continua esposizione dei dubbi sorti durante il lavoro. All'inizio le conoscenze non erano omogenee tra i vari membri ma nello sviluppo si sono sufficientemente allineate. Per svolgere le user stories ci siamo divisi in coppie per avvantaggiare la fase di testing e prendere decisioni comuni, il team in questo modo ha sempre avuto un controllo generale durante tutto lo sviluppo.
+> La parte più difficile del progetto è stata cercare di trasformare tutti i membri del team in full-stack developer, colui che è diventato il nostro Scrum Master aveva già molte conoscenze di base, tuttavia per il resto del team è stato complesso riuscire a coprire tutti i ruoli e a sviluppare le conoscenze necessarie.
 
 
 ## Sprint 1
@@ -65,7 +68,7 @@ Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stor
 
 ![](https://github.com/LeonardoMalcotti/TheCameron/blob/cea67b0709cd69c4345726c10bd9e7f84b94ff1d/image/chart1.png)
 
-Come possiamo notare dal burndown chart lo sviluppo ha avuto un andamento piuttosto regolare, le ore di lavoro previste erano 84 mentre le ore effettive di lavoro sono state 74,5.
+Come possiamo notare dal burndown chart lo sviluppo ha avuto un andamento piuttosto regolare, le ore di lavoro previste erano 84 mentre le ore effettive di lavoro sono state 74,5 in 17 giorni lavorativi, alcuni task hanno richiesto meno ore del previsto.
 
 Linea Blu definisce l'andamento previsto a 84 ore lavorative.
 
@@ -81,7 +84,7 @@ Linea Rosso definisce l'andamento effettivo del lavoro
 
 ### Commento
 
-(*)Durante questo primo sprint il team ha lavorato in maniera coesa, ci è piaciuto molto il clima di aiuto e collaborazione creato, la suddivisione del lavoro è stata equa e il lavoro tra coppie, per lo sviluppo e il testing, è stato molto produttivo. Il tempo di lavoro tuttavia è stato dilazionato, molti giorni non sono stati produttivi e i 17 giorni previsti per il primo sprint sono stati suddivisi in poco più di un mese.
+Durante questo primo sprint il team ha lavorato in maniera coesa, ci è piaciuto molto il clima di aiuto e collaborazione creato, la suddivisione del lavoro è stata equa e il lavoro tra coppie, per lo sviluppo e il testing, è stato molto produttivo. Il tempo di lavoro tuttavia è stato dilazionato, molti giorni non sono stati produttivi e i 17 giorni previsti per il primo sprint sono stati suddivisi in poco più di un mese.
 
 (commenti generali finali sullo Sprint #1: cosa ha funzionato bene e cosa no, altri commenti finali)
 
@@ -92,7 +95,7 @@ Nel secondo sprint sono state terminate le ultime 5 user stories riguardanti la 
 
 ![](https://github.com/LeonardoMalcotti/TheCameron/blob/65c6154a85f1ad8818a3646f2b38450b06404632/image/chart2.png)
 
-Dal burndown chart, come nel primo sprint, si può notare che le ore stimate di lavoro sono state superiori alle ore effettive di lavoro, in particolare sono state stimate 72 ore e il lavoro ha richiesto 68,5 ore. Il lavoro e le ore sono state dilazionate nel tempo come il primo sprint ma siamo comunque riusciti a concludere il lavoro in 14 giorni lavorativi.
+Dal burndown chart, come nel primo sprint, si può notare che le ore stimate di lavoro sono state superiori alle ore effettive di lavoro, in particolare sono state stimate 72 ore e il lavoro ha richiesto 68,5 ore. Il lavoro e le ore sono state dilazionate nel tempo come il primo sprint ma siamo comunque riusciti a concludere il lavoro in 14 giorni lavorativi. Verso la metà dei giorni disponibili si può notare che il ritmo lavorativo ha leggermente rallentato portando più lavoro nei giorni finali per sviluppare gli item richiesti.
 
 Linea Blu definisce l'andamento previsto a 72 ore lavorative.
 
@@ -108,7 +111,7 @@ Linea Rosso definisce l'andamento effettivo del lavoro
 
 ### Commento
 
-(commenti generali finali sullo Sprint #2: cosa ha funzionato bene e cosa no, altri commenti finali)
+Nel secondo sprint abbiamo abbiamo riscontrato i medesimi problemi di tempo del primo sprint, ovvero i 14 giorni lavorativi sono stati dilazionati in quasi un mese. Anche qui il team è stato coeso molte user stories sono state iniziate dal membro volontario ma sono state sistemate, corrette o concluse con gli altri membri. Ogni user stories è stata sviluppata da un 'volontario' ma a differenza del primo sprint ogni membro ha contribuito allo sviluppo, poiché le user stories avevo molte parti comuni e dovevo dunque mantenere le stesse logiche.
 
 
 ## Heroku - How to demo offline 
@@ -121,7 +124,7 @@ Per l'utilizzo in locale della web app è necessario:
 
 - Heroku CLI
 
-In seguito, per avviare in locale la web app, è necessario clonare in locale la repository e navigare nella cartella del progetto, successivamente eseguire i seguenti comandi:
+In seguito, per avviare in locale la web app, è necessario clonare in locale la repository e navigare nella root directory del progetto, successivamente eseguire i seguenti comandi:
 
 - `npm install`
 
