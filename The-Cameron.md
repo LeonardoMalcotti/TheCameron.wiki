@@ -130,4 +130,8 @@ In seguito, per avviare in locale la web app, è necessario clonare in locale la
 
 - `heroku local web`
 
-Avviato il server, per accedere alla pagina andare all'url `http://localhost:3000/`
+Se non si dispone di un file .env locale si possono utilizzare le variabili usate da heroku con il comando:
+
+- `heroku config -s >> .env`
+
+Avviato il server, per accedere alla pagina andare all'url `http://localhost:8080/`
