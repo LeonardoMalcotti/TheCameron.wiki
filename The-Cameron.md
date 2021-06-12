@@ -4,7 +4,7 @@ The Cameron è una web app di condivisione e pubblicazione articoli. L'utente ha
 
 - Leonardo Javier Malcotti, 203097, leonardo.malcotti@studenti.unitn.it
 - Francesca Elipanni, 201983, francesca.elipanni@studenti.unitn.it
-- Andrea Lovo, andrea.lovo@studenti.unitn.it
+- Andrea Lovo, 202587, andrea.lovo@studenti.unitn.it
 - Filippo Fanton, 200581, filippo.fanton@studenti.unitn.it
 
 ### Brainstorming
