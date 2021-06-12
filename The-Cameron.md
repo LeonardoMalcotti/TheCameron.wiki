@@ -3,7 +3,7 @@ The Cameron è una web app di condivisione e pubblicazione articoli. L'utente ha
 ### Componenti gruppo
 
 - Leonardo Javier Malcotti, 203097, leonardo.malcotti@studenti.unitn.it
-- Francesca Elipanni, francesca.elipanni@studenti.unitn.it
+- Francesca Elipanni, 201983, francesca.elipanni@studenti.unitn.it
 - Andrea Lovo, andrea.lovo@studenti.unitn.it
 - Filippo Fanton, filippo.fanton@studenti.unitn.it
 
@@ -15,7 +15,7 @@ The Cameron è una web app di condivisione e pubblicazione articoli. L'utente ha
 
 ## Introduzione
 
-Il progetto ha avuto un andamento regolare per quando riguardo lo sviluppo, ha seguito in maniera coerente il product backlog e le user stories sono state concluse senza particolari aggiunte o variazioni. Segnaliamo, tuttavia, i tempi previsti per lo sviluppo che non sono stati congrui con i tempi effettivi, i giorni di lavoro sono stati dilazionati nel tempo posticipando la consegna, mentre le unità di ore previste per le user stories sono state in molti casi sovrastimate.
+Il progetto ha avuto un andamento regolare per quando riguardo lo sviluppo, ha seguito in maniera coerente il product backlog e le user stories sono state concluse con poche variazioni. Segnaliamo, tuttavia, i tempi previsti per lo sviluppo che non sono stati congrui con i tempi effettivi, i giorni di lavoro sono stati dilazionati nel tempo posticipando la consegna, mentre le unità di ore previste per le user stories sono state in molti casi sovrastimate.
 
 ### Link 
 
