@@ -53,7 +53,7 @@ Una feature, user story o item è concluso se:
 
 Durante la progettazione Leonardo Malcotti ha rivestito il ruolo di Scrum Master monitorando i progressi e dividendo e organizzando il lavoro. Nei daily scrum sono state definite l'API, la documentazione e la suddivisione delle user stories in base alla mole di lavoro che presentavano, il team ha lavorato a coppie per potersi coordinare meglio nella fase di testing.
 
-### Backlog gromming e sviluppo
+### Backlog grooming e sviluppo
 
 Come accennato in precedenza il product backlog non ha avuto particolari variazioni, è rimasto coerente alla stesura iniziale.
 Come modifiche possiamo segnalare la user story 10 la quale richiedeva una homepage personalizzata per utenti abbonati che, tuttavia, abbiamo deciso di togliere poiché superflua. Possiamo aggiungere che graficamente non abbiamo tenuto la stesura del mockup iniziale modificandola nel corso del lavoro.
