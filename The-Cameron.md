@@ -111,20 +111,20 @@ Linea Rosso definisce l'andamento effettivo del lavoro
 
 ### Commento
 
-Nel secondo sprint abbiamo abbiamo riscontrato i medesimi problemi di tempo del primo sprint, ovvero i 14 giorni lavorativi sono stati dilazionati in quasi un mese. Anche qui il team è stato coeso molte user stories sono state iniziate dal membro volontario ma sono state sistemate, corrette o concluse con gli altri membri. Ogni user stories è stata sviluppata da un 'volontario' ma a differenza del primo sprint ogni membro ha contribuito allo sviluppo, poiché le user stories avevo molte parti comuni e dovevo dunque mantenere le stesse logiche.
+Nel secondo sprint abbiamo riscontrato i medesimi problemi di tempo del primo sprint, ovvero i 14 giorni lavorativi sono stati dilazionati in quasi un mese. Anche qui il team è stato coeso, molte user stories sono state iniziate dal membro volontario ma sono state sistemate, corrette o concluse con gli altri membri. Ogni user stories è stata sviluppata da un 'volontario' ma a differenza del primo sprint ogni membro ha contribuito allo sviluppo, poiché le user stories avevo molte parti comuni e doveva dunque mantenere le stesse logiche.
 
 
 ## Heroku - How to demo offline 
 
 * [Heroku](https://thecameron.herokuapp.com)
 
-Per l'utilizzo in locale della web app è necessario:
+Per l'utilizzo in locale della web app è necessario aver installato :
 
 - node.js
 
 - Heroku CLI
 
-In seguito, per avviare in locale la web app, è necessario clonare in locale la repository e navigare nella root directory del progetto, successivamente eseguire i seguenti comandi:
+Per avviare in locale la web app è necessario clonare in locale la repository e navigare nella root directory del progetto, successivamente eseguire i seguenti comandi:
 
 - `npm install`
 
