@@ -49,18 +49,19 @@ Una feature, user story o item è concluso se:
 
 ## Sprint
 
-### Introduzione, Prescrizioni scrum e backlog gromming
+### Introduzione e Prescrizioni scrum 
 
-Leonardo Malcotti, per via delle sue maggiori conoscenze ha rivestito il ruolo di Scrum Master monitorando i progressi e dividendo e organizzando il lavoro. Nei daily scrum sono state definite l'API, la documentazione e la suddivisione delle user stories in base alla mole di lavoro che presentavano, il team ha lavorato a coppie per potersi coordinare meglio nella fase di testing.
-Come accennato in precedenza il product backlog non ha avuto particolari variazioni, è rimasto coerente alla stesura iniziale. 
-Nel secondo sprint oltre alle user stories sono stati aggiungi due Item riguardanti correzioni front-end e back-end (causa merge), grafica, controllo API e test, organizzazione del codice con commenti e documentazione finale. A livello di svilluppo molte tecniche e strategie le abbiamo sviluppate durante il percorso, per esempio non presentiamo un Committing strategy.
-Per i test abbiamo scelto di sviluppare dei test atomici per ogni chiamata in particolare di testare i vari errori possibili.
+Durante la progettazione Leonardo Malcotti, per via delle sue maggiori conoscenze ha rivestito il ruolo di Scrum Master monitorando i progressi e dividendo e organizzando il lavoro. Nei daily scrum sono state definite l'API, la documentazione e la suddivisione delle user stories in base alla mole di lavoro che presentavano, il team ha lavorato a coppie per potersi coordinare meglio nella fase di testing.
+
+### Backlog gromming e sviluppo
+
+Come accennato in precedenza il product backlog non ha avuto particolari variazioni, è rimasto coerente alla stesura iniziale.
+Come modifiche possiamo segnalare la user story 10 la quale richiedeva una homepage personalizzata per utenti abbonati che, tuttavia, abbiamo deciso di togliere poiché superflua. 
+Nel secondo sprint oltre alle user stories predefinite sono stati aggiungi due Item riguardanti correzioni front-end e back-end (causa merge), grafica, controllo API e test, organizzazione del codice con commenti e documentazione finale. A livello di svilluppo molte tecniche e strategie le abbiamo sviluppate durante il percorso, per esempio non presentiamo un Committing strategy, in fase di testing abbiamo preferito sviluppare dei test atomici per ogni chiamata focalizzandoci in particolare nelle possibili risposte di errore.
 
 ### Dinamiche di gruppo
 
 Il team ha lavorato bene, con una partecipazione generale da parte di tutti i membri e una continua esposizione dei dubbi sorti durante il lavoro. All'inizio le conoscenze non erano omogenee tra i vari membri ma nello sviluppo si sono sufficientemente allineate. Per svolgere le user stories ci siamo divisi in coppie per avvantaggiare la fase di testing e prendere decisioni comuni, il team in questo modo ha sempre avuto un controllo generale durante tutto lo sviluppo.
-> La parte più difficile del progetto è stata cercare di trasformare tutti i membri del team in full-stack developer, colui che è diventato il nostro Scrum Master aveva già molte conoscenze di base, tuttavia per il resto del team è stato complesso riuscire a coprire tutti i ruoli e a sviluppare le conoscenze necessarie.
-
 
 ## Sprint 1
 
@@ -85,8 +86,6 @@ Linea Rosso definisce l'andamento effettivo del lavoro
 ### Commento
 
 Durante questo primo sprint il team ha lavorato in maniera coesa, ci è piaciuto molto il clima di aiuto e collaborazione creato, la suddivisione del lavoro è stata equa e il lavoro tra coppie, per lo sviluppo e il testing, è stato molto produttivo. Il tempo di lavoro tuttavia è stato dilazionato, molti giorni non sono stati produttivi e i 17 giorni previsti per il primo sprint sono stati suddivisi in poco più di un mese.
-
-(commenti generali finali sullo Sprint #1: cosa ha funzionato bene e cosa no, altri commenti finali)
 
 
 ## Sprint 2
