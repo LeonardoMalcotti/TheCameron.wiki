@@ -56,7 +56,7 @@ Durante la progettazione Leonardo Malcotti, per via delle sue maggiori conoscenz
 ### Backlog gromming e sviluppo
 
 Come accennato in precedenza il product backlog non ha avuto particolari variazioni, è rimasto coerente alla stesura iniziale.
-Come modifiche possiamo segnalare la user story 10 la quale richiedeva una homepage personalizzata per utenti abbonati che, tuttavia, abbiamo deciso di togliere poiché superflua. 
+Come modifiche possiamo segnalare la user story 10 la quale richiedeva una homepage personalizzata per utenti abbonati che, tuttavia, abbiamo deciso di togliere poiché superflua. Possiamo aggiungere che graficamente non abbiamo tenuto la stesura del mockup iniziale modificandola nel corso del lavoro.
 Nel secondo sprint oltre alle user stories predefinite sono stati aggiungi due Item riguardanti correzioni front-end e back-end (causa merge), grafica, controllo API e test, organizzazione del codice con commenti e documentazione finale. A livello di svilluppo molte tecniche e strategie le abbiamo sviluppate durante il percorso, per esempio non presentiamo un Committing strategy, in fase di testing abbiamo preferito sviluppare dei test atomici per ogni chiamata focalizzandoci in particolare nelle possibili risposte di errore.
 
 ### Dinamiche di gruppo
