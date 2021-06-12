@@ -51,7 +51,7 @@ Una feature, user story o item è concluso se:
 
 ### Introduzione e Prescrizioni scrum 
 
-Durante la progettazione Leonardo Malcotti, per via delle sue maggiori conoscenze ha rivestito il ruolo di Scrum Master monitorando i progressi e dividendo e organizzando il lavoro. Nei daily scrum sono state definite l'API, la documentazione e la suddivisione delle user stories in base alla mole di lavoro che presentavano, il team ha lavorato a coppie per potersi coordinare meglio nella fase di testing.
+Durante la progettazione Leonardo Malcotti ha rivestito il ruolo di Scrum Master monitorando i progressi e dividendo e organizzando il lavoro. Nei daily scrum sono state definite l'API, la documentazione e la suddivisione delle user stories in base alla mole di lavoro che presentavano, il team ha lavorato a coppie per potersi coordinare meglio nella fase di testing.
 
 ### Backlog gromming e sviluppo
 
