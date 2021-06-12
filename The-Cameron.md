@@ -107,6 +107,7 @@ Linea Rosso definisce l'andamento effettivo del lavoro
 * [Set up project](https://github.com/LeonardoMalcotti/TheCameron/projects/2)
 
 * [Test cases 2](https://docs.google.com/spreadsheets/d/11oGFdyBGam-vRw1_jLeWh1wH0qBhMb8B/edit#gid=1384429255)
+> Alcuni test sono stati riportati nel primo documento di test poiché sono stati un ampliamento di user precedenti, per esempio l'aggiunta di tag.
 
 ### Commento
 
