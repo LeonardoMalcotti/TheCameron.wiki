@@ -65,7 +65,7 @@ Il team ha lavorato bene, con una partecipazione generale da parte di tutti i me
 
 ## Sprint 1
 
-Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stories. La web app al termine dello sprint presenta lo scheletro del sito ovvero la possibilità di registrarsi, loggarsi e abbonarsi, scrivere e leggere articoli e avere un homepage e poter effettuare ricerche tra autori e articoli. Essendo maggiormente complesso rispetto al secondo è stato preferito creare un'interfaccia base senza particolarità grafiche.
+Lo sprint 1 raggruppa tutte le funzionalità base, per un totale di 11 User Stories. Al termine dello sprint ogni feature ha una implementazione front-end funzionale ai test delle chiamate e delle funzionalità implementate del sito, ovvero la possibilità di registrarsi, loggarsi e abbonarsi, scrivere e leggere articoli e avere un homepage e poter effettuare ricerche tra autori e articoli. Essendo maggiormente complesso rispetto al secondo è stato preferito creare un'interfaccia base senza particolarità grafiche.
 
 ![](https://github.com/LeonardoMalcotti/TheCameron/blob/cea67b0709cd69c4345726c10bd9e7f84b94ff1d/image/chart1.png)
 
