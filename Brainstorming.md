@@ -18,8 +18,6 @@ Registrato: utente che si registra e accede al sito con i propri dati personali,
 
 Abbonato: utente non solo registrato ma anche pagamente il servizio, ha le stesse proprietà del registrato ma non possiede restrizioni e ha la possibilità di scrivere articoli e definire la classe di utente che può accedervi.
 
-(Per ciascuna di esse definire i bisogni/problemi e gli eventuali insights ad essi collegati.)
-
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1nT33xRQweB162Ilxq3Zt4q_0o57-XM8jJG8rS4yGwcM/edit)
 
 ## Mockup 
